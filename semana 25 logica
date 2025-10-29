@@ -1,0 +1,38 @@
+1-Atividade
+matriz_notas = [
+    [7.5, 8.0, 6.5],
+    [9.0, 7.5, 8.5],
+    [6.0, 7.0, 7.5]
+]
+
+
+matriz_transposta_notas = list(zip(*matriz_notas))
+
+
+for i in range(len(matriz_transposta_notas)):
+    print(matriz_transposta_notas[i])
+
+2-Atividade
+
+estacionamento = [
+    [0, 0, 0, 0],
+    [0, 0, 0, 0],
+    [0, 0, 0, 0]
+]
+
+def ocupar(vaga_linha, vaga_coluna):
+    estacionamento[vaga_linha][vaga_coluna] = 1
+
+def liberar(vaga_linha, vaga_coluna):
+    estacionamento[vaga_linha][vaga_coluna] = 0
+
+# Exemplo de uso
+ocupar(0, 1)
+ocupar(1, 2)
+ocupar(2, 3)
+
+liberar(1, 2)
+
+# Mostrar mapa final do estacionamento
+for i in range(len(estacionamento)):
+    print(estacionamento[i])
