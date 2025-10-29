@@ -33,6 +33,6 @@ ocupar(2, 3)
 
 liberar(1, 2)
 
-# Mostrar mapa final do estacionamento
+
 for i in range(len(estacionamento)):
     print(estacionamento[i])
